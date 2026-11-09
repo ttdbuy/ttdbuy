@@ -337,26 +337,25 @@
         // 客服号码池：只保留正在使用的号码。每个号码的 agentId 必须唯一。
         // ⚠ 更换第一位备用客服时，请同时更新上面的静态 HTML 号码和 href。
         const whatsappData = [
-            { number: "+86 13859520521", link: "https://wa.me/8613859520521", agentId: "agent-01" },
-            { number: "+86 13225077853", link: "https://wa.me/8613225077853", agentId: "agent-02" },
-            { number: "+86 13225071785", link: "https://wa.me/8613225071785", agentId: "agent-03" },
-            { number: "+86 13215947237", link: "https://wa.me/8613215947237", agentId: "agent-04" },
-            { number: "+86 13626039525", link: "https://wa.me/8613626039525", agentId: "agent-05" },
-            { number: "+86 18006975524", link: "https://wa.me/8618006975524", agentId: "agent-06" },
-            { number: "+86 17689390910", link: "https://wa.me/8617689390910", agentId: "agent-07" },
-            { number: "+86 13275021998", link: "https://wa.me/8613275021998", agentId: "agent-08" },
-            { number: "+86 18965178078", link: "https://wa.me/8618965178078", agentId: "agent-09" },
-            { number: "+86 18559770323", link: "https://wa.me/8618559770323", agentId: "agent-10" },
-            { number: "+86 15710694305", link: "https://wa.me/8615710694305", agentId: "agent-11" },
-        ];
+    { number: "+86 13215947237", link: "https://wa.me/8613215947237", agentId: "agent-01" },
+    { number: "+86 13225077853", link: "https://wa.me/8613225077853", agentId: "agent-02" },
+    { number: "+86 18559770323", link: "https://wa.me/8618559770323", agentId: "agent-03" },
+    { number: "+86 13225071785", link: "https://wa.me/8613225071785", agentId: "agent-04" },
+    { number: "+86 13275021998", link: "https://wa.me/8613275021998", agentId: "agent-05" },
+    { number: "+86 18250120245", link: "https://wa.me/8618250120245", agentId: "agent-06" },
+    { number: "+86 17689390910", link: "https://wa.me/8617689390910", agentId: "agent-07" },
+    { number: "+86 18965178078", link: "https://wa.me/8618965178078", agentId: "agent-08" },
+    { number: "+86 13859520521", link: "https://wa.me/8613859520521", agentId: "agent-09" },
+    { number: "+86 18006975524", link: "https://wa.me/8618006975524", agentId: "agent-10" },
+    { number: "+86 13626039525", link: "https://wa.me/8613626039525", agentId: "agent-11" },
+    { number: "+86 15805932843", link: "https://wa.me/8615805932843", agentId: "agent-12" }
+];
 
-        // 最后一道故障兜底。即使号码池误删为空，也能跳转到现有的备用客服。
-        // 注意：静态 HTML 的备用号码应当始终与这里一致。
-        const STATIC_FALLBACK_AGENT = {
-            number: "+86 13859520521",
-            link: "https://wa.me/8613859520521",
-            agentId: "agent-01"
-        };
+const STATIC_FALLBACK_AGENT = {
+    number: "+86 13215947237",
+    link: "https://wa.me/8613215947237",
+    agentId: "agent-01"
+};
 
         // 语言翻译数据
         const translations = {
